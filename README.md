@@ -279,6 +279,9 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
 
 ### Agent Evolution
 
+- **[System-0 Autonomous Mobile Agents: Sub-Second Execution via Zero-Context-Bloat Recursive Skill Crystallization and Bare-Metal On-Device Compilation](https://chongyangzhang92-hub.github.io/Sol-Next/paper.html)** (*2026*) `Open Monograph & Apache-2.0 Code`
+  > Introduces a prompt-external System-0 compiled-reflex layer (Delta C_prompt = 0) beneath System-1/System-2 for Android mobile GUI agents alongside the open-source Rust 2024 + Kotlin reference implementation Sol Next v0.1.0-beta, cutting 10-step cross-app tasks from 28.4 s / ~28k tokens to 3.82 s / ~2.6k tokens on first run and 0.145 s / 0 cloud LLM tokens on crystallized replay.
+
 - **[Evolutionary optimization of model merging recipes](https://www.nature.com/articles/s42256-024-00975-8)** (*2025*) `NMI`
   > Proposes an evolutionary approach for model merging, operating in two spaces, enabling cross - domain merging and introducing a new model composition paradigm.
 
