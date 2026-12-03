@@ -570,6 +570,9 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
 - **[Stress-testing the resilience of the Austrian healthcare system using agent-based simulation](https://doi.org/10.1038/s41467-022-31766-7)** (*2022*) `Nature Communications`
   > A data - driven agent - based framework quantifies regional healthcare resilience to shocks, helps identify care access bottlenecks and relates systemic to individual indicators.
 
+- **[PATIENT-Ψ: Using Large Language Models to Simulate Patients for Training Mental Health Professionals](https://arxiv.org/abs/2405.19660)** (*2024*) `*ACL`
+  > Builds LLM-simulated therapy patients from CBT cognitive models so mental health trainees can practice; a user study with trainees and experts finds them closer to real patients than GPT-4.
+
 ### Datasets & Benchmarks
 
 - **[AgentHarm: Benchmarking Robustness of LLM Agents on Harmful Tasks](https://openreview.net/pdf?id=AC5n7xHuR1)** (*2025*) `ICLR`
@@ -736,6 +739,15 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
 
 - **[FireAct: Toward Language Agent Fine-tuning](http://arxiv.org/abs/2310.05915)** (*2023*) `Arxiv`
   > The paper explores LM fine - tuning for language agents. It proposes FireAct using diverse data, revealing benefits and offering experimental insights.
+
+- **[The PokeAgent Challenge: Competitive and Long-Context Learning at Scale](https://arxiv.org/abs/2603.15563)** (*2025*) `NeurIPS`
+  > Introduces PokeAgent, a Pokémon benchmark with a Battling track (partial observability, game-theoretic reasoning) and a Speedrunning track (long-horizon planning), with RL and LLM baselines and a NeurIPS 2025 competition of 100+ teams.
+
+- **[The MineRL BASALT Competition on Learning from Human Feedback](https://arxiv.org/abs/2107.01969)** (*2021*) `NeurIPS`
+  > Introduces BASALT, a Minecraft benchmark of hard-to-specify tasks with no reward function, where agents learn from human demonstrations and feedback and are evaluated by human judges.
+
+- **[MineRL Diamond 2021 Competition: Overview, Results, and Lessons Learned](https://arxiv.org/abs/2202.10583)** (*2022*) `NeurIPS`
+  > Reports on the MineRL Diamond 2021 competition on sample-efficient learning to obtain a diamond in Minecraft from human demonstrations, including an open track that lowered the barrier for newcomers, and lessons for running agent competitions.
 
 ### Ethics
 
