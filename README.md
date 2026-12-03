@@ -56,6 +56,9 @@ Our survey covers the rapidly evolving field of LLM agents, with a significant i
 
 ### Agent Collaboration
 
+- **[LatComm: Reusable Context Compression for Latent Communication between Large Language Models](https://arxiv.org/abs/2610.26840)** (*2026*) `Arxiv`
+  > Proposes LatComm, a latent communication interface that compresses shared long contexts once into reusable latent packets read via prompt-gated cross-attention across multiple LLMs.
+
 - **[Foam-Agent: Towards Automated Intelligent CFD Workflows](https://arxiv.org/abs/2505.04997)** (*2025*) `Arxiv`
   > The paper presents Foam - Agent, a multi - agent framework automating CFD workflows from natural language. It features unique retrieval, file - generation and error - correction systems, lowering expertise barriers.
 
@@ -571,6 +574,9 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
   > A data - driven agent - based framework quantifies regional healthcare resilience to shocks, helps identify care access bottlenecks and relates systemic to individual indicators.
 
 ### Datasets & Benchmarks
+
+- **[ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605)** (*2026*) `Arxiv`
+  > Introduces CrossRPO contrast-set RL training along with ViRA-Train, ViRA-Bench, and open-source visual agents (ViRA-9B/27B) for ultra-high-resolution (21–120MP) visual reasoning.
 
 - **[AgentHarm: Benchmarking Robustness of LLM Agents on Harmful Tasks](https://openreview.net/pdf?id=AC5n7xHuR1)** (*2025*) `ICLR`
   > Proposes AgentHarm, a new benchmark for LLM agents' robustness. Covers 11 harm categories, enabling evaluation of attacks and defenses.
