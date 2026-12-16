@@ -157,6 +157,9 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
 
 ### Agent Construction
 
+- **[JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces](https://arxiv.org/abs/2610.00437)** (*2026*) `arXiv`
+  > Introduces a training-free compositional policy connecting natural-language task specifications to adaptive finite action spaces with parallel spawning, shared prefix reuse, and branch recovery.
+
 - **[Planning with Multi-Constraints via Collaborative Language Agents](https://aclanthology.org/2025.coling-main.672/)** (*2025*) `*ACL`
   > This paper proposes PMC, a zero - shot method for LLM - based multi - agent systems. It simplifies complex, constraint - heavy task planning via task decomposition.
 
@@ -278,6 +281,9 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
   > Presents a framework for LLM - based AI agents, designs two agent types, evaluating TPTU abilities to guide LLM use in AI apps.
 
 ### Agent Evolution
+
+- **[Learning CLI Agents with Structured Action Credit under Selective Observation](https://arxiv.org/abs/2605.08013)** (*2026*) `NeurIPS`
+  > Proposes Action Advantage Assignment (A³) for AST-structured turn-level credit assignment, σ-Reveal for token-budgeted context selection, and the verifiable ShellOps CLI benchmark.
 
 - **[Evolutionary optimization of model merging recipes](https://www.nature.com/articles/s42256-024-00975-8)** (*2025*) `NMI`
   > Proposes an evolutionary approach for model merging, operating in two spaces, enabling cross - domain merging and introducing a new model composition paradigm.
