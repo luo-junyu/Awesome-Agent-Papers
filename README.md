@@ -572,6 +572,9 @@ language models](https://www.nature.com/articles/s41586-023-06792-0)** (*2023*) 
 
 ### Datasets & Benchmarks
 
+- **[Interactive Visual Gym: Evaluating Visual Assistants with Simulated Human Users in Interactive Worlds](https://arxiv.org/abs/2611.08286)** (*2026*) `ICLR`
+  > Introduces IVG-Bench for evaluating visual assistants in closed-loop multi-turn interaction with simulated human users across cooking, household, and mobile-UI environments, measuring in-time task success, user-mistake detection, and interaction quality.
+
 - **[AgentHarm: Benchmarking Robustness of LLM Agents on Harmful Tasks](https://openreview.net/pdf?id=AC5n7xHuR1)** (*2025*) `ICLR`
   > Proposes AgentHarm, a new benchmark for LLM agents' robustness. Covers 11 harm categories, enabling evaluation of attacks and defenses.
 
